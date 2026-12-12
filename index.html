@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="description" content="DIGIY AUDIO — Colle un texte, choisis la voix du téléphone, range-le et écoute-le." />
   <meta name="theme-color" content="#07111f" />
-  <meta name="referrer" content="no-referrer">
-  <title>DIGIY AUDIO V2 — LIBERTÉ ∞</title>
+  <title>DIGIY AUDIO — lecteur public</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='75' font-size='75'>🎧</text></svg>" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
   <style>
     :root{--bg:#07111f;--text:#e5eefb;--muted:#9fb0c8;--gold:#facc15;--green:#10b981;--violet:#4f46e5;--line:rgba(255,255,255,.14);--safe-top:env(safe-area-inset-top,0px);--safe-right:env(safe-area-inset-right,0px);--safe-bottom:env(safe-area-inset-bottom,0px);--safe-left:env(safe-area-inset-left,0px)}
     *{box-sizing:border-box;margin:0;padding:0}
@@ -18,24 +18,17 @@
     .wrap{max-width:1120px;margin:auto;padding:26px calc(var(--safe-right) + 14px) calc(var(--safe-bottom) + 40px) calc(var(--safe-left) + 14px)}
     .hero,.card{border:1px solid var(--line);border-radius:30px;background:radial-gradient(circle at top left,rgba(250,204,21,.14),transparent 35%),radial-gradient(circle at bottom right,rgba(16,185,129,.13),transparent 42%),rgba(10,19,35,.78);box-shadow:0 22px 58px rgba(0,0,0,.32);backdrop-filter:blur(14px)}.hero{padding:clamp(22px,5vw,44px)}.card{padding:18px}.badge{display:inline-flex;margin-bottom:14px;min-height:34px;padding:8px 12px;border-radius:999px;border:1px solid rgba(250,204,21,.32);background:rgba(250,204,21,.1);color:#fef3c7;font-size:12px;font-weight:900}h1{font-size:clamp(36px,8vw,76px);line-height:.92;letter-spacing:-.07em;color:#fff;font-weight:900;max-width:11ch}.lead{margin-top:16px;max-width:72ch;color:var(--muted);font-weight:700;font-size:clamp(15px,2.4vw,18px);line-height:1.7}.actions,.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:16px}.btn{min-height:48px;border:none;border-radius:999px;padding:13px 17px;display:inline-flex;align-items:center;justify-content:center;gap:8px;cursor:pointer;font-weight:900;color:#0f172a;background:linear-gradient(135deg,var(--gold),var(--green));box-shadow:0 16px 34px rgba(16,185,129,.18)}.btn.stop{background:rgba(239,68,68,.13);color:#fecaca;border:1px solid rgba(239,68,68,.28);box-shadow:none}.btn.soft{background:rgba(255,255,255,.08);color:var(--text);border:1px solid rgba(255,255,255,.14);box-shadow:none}.state{min-height:48px;border-radius:999px;padding:13px 15px;display:inline-flex;align-items:center;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.06);color:rgba(229,238,251,.78);font-size:13px;font-weight:900}.progress{margin-top:14px;height:8px;border-radius:999px;overflow:hidden;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.06)}.progress span{display:block;width:0%;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--gold),var(--green),var(--violet));transition:width .18s linear}.settings{margin-top:14px;border:1px solid rgba(255,255,255,.12);border-radius:22px;padding:14px;background:rgba(255,255,255,.055);display:grid;grid-template-columns:1.2fr .5fr .5fr auto;gap:10px;align-items:end}.field label{display:block;color:rgba(229,238,251,.72);font-size:12px;font-weight:900;margin-bottom:6px}.field select,.field input{width:100%;min-height:42px;border-radius:14px;border:1px solid rgba(255,255,255,.14);background:#101b2f;color:#fff;padding:9px 11px;font-weight:800}.field input{accent-color:var(--gold)}.hint{grid-column:1/-1;color:rgba(229,238,251,.62);font-size:12px;line-height:1.55;font-weight:750}.grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.35fr);gap:16px;margin-top:16px}.card h2{font-size:20px;line-height:1.1;color:#fff;letter-spacing:-.03em;font-weight:900;margin-bottom:8px}.help,.tiny{color:var(--muted);line-height:1.6;font-weight:750}.help{font-size:14px;margin-bottom:12px}.tiny{font-size:12px;margin-top:12px}textarea{width:100%;min-height:170px;resize:vertical;padding:14px;border-radius:20px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.07);color:#fff;outline:none;line-height:1.6;font-weight:700}textarea::placeholder{color:rgba(229,238,251,.45)}textarea:focus{border-color:rgba(250,204,21,.45);box-shadow:0 0 0 4px rgba(250,204,21,.08)}.readerHead{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;border-bottom:1px solid rgba(255,255,255,.12);padding-bottom:14px;margin-bottom:14px}.kicker{color:#a7f3d0;text-transform:uppercase;letter-spacing:.08em;font-size:11px;font-weight:900;margin-bottom:5px}.text{white-space:pre-wrap;line-height:1.82;color:#eaf2ff;font-size:16px;font-weight:650;max-height:520px;overflow:auto;padding-right:4px}.list{display:flex;flex-direction:column;gap:8px;max-height:420px;overflow:auto;margin-top:12px}.item{width:100%;text-align:left;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.06);color:var(--text);border-radius:18px;padding:12px;cursor:pointer}.item.active{border-color:rgba(16,185,129,.42);background:rgba(16,185,129,.14)}.item strong{display:block;font-size:14px;line-height:1.25;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.item small{display:block;margin-top:5px;color:rgba(229,238,251,.58);font-weight:800}footer{padding:22px 0 0;text-align:center;color:rgba(229,238,251,.62);font-size:13px;font-weight:800}
     @media(max-width:820px){.nav .txt{display:none}.grid{grid-template-columns:1fr}h1{max-width:none}.actions .btn,.actions .state{width:100%}.readerHead{flex-direction:column}.readerHead .btn{width:100%}.settings{grid-template-columns:1fr}.settings .btn{width:100%}}
-  [hidden]{display:none!important}#lib{margin:18px 0}#lib audio,#tracks{display:block;width:100%;margin:12px 0}#lib select{max-width:100%;padding:9px;border-radius:10px;color:#20392e;background:white}#lib label{display:block;margin:10px 0}#lib input{max-width:100%}#lib summary{cursor:pointer;margin:14px 0;font-weight:bold}#lib #consent{width:auto}#lib{overflow-wrap:anywhere}#lib .row{flex-wrap:wrap}#lib #msg{font-weight:600;font-size:14px} .card{min-width:0}#lib{scroll-margin-top:130px}#lib a:not(.btn){color:var(--gold)}.readerHead{flex-wrap:wrap}#readerTitle,#readerText,.item{overflow-wrap:anywhere}#lib input[type=checkbox]{width:20px;height:20px;vertical-align:middle;accent-color:#10b981}#lib label{line-height:1.5}#lib #msg{color:#8ce8c0;margin:12px 0}#lib details{border-top:1px solid var(--line)}#lib select{font-size:16px}.row{flex-wrap:wrap}#speaker{min-width:140px}#lib .tiny{line-height:1.55}#lib .btn{min-height:44px}#lib a.btn{text-decoration:none}#lib audio{min-width:0}.readerHead>div{min-width:0}#lib button:disabled{opacity:.65}#lib .btn.stop{color:white}#lib a.btn{display:inline-flex;align-items:center}#lib h2{margin:10px 0}#picked{margin:10px 0}#gen{background:#07111f75;padding:14px;border-radius:18px}#lib #gen .row{margin:10px 0 0}
-body.light{--muted:#445a52;--text:#183c33;--line:#ceddd1;background:#f8f3e8;color:#183c33}
-.light :is(.hero,.card,.top,#lib #gen,.field select,textarea,.btn.soft, .nav a,.item){background:#fffef8;border:1px solid #ceddd1;color:#183c33}
-.light :is(.brand,h1,h2,.lead,.item strong,.field label,.hint,.state,.text,.kicker,.badge,.tiny,.item small,#lib a:not(.btn),#lib #msg){color:#183c33;-webkit-text-fill-color:currentColor}
-.light .item.active,.light #lib #gen{background:#eef6e9}.light .btn.stop,.light #lib .btn.stop{color:#971c1c}
-.light textarea::placeholder{color:#536c62}.light a{color:#14533e}a.btn{text-decoration:none}
-@media(max-width:560px){.top{position:relative}.wrap{padding-top:12px}#lib{scroll-margin-top:12px}.hero,.card{padding:18px}.nav{gap:5px}}
-</style>
+  </style>
 </head>
 <body>
-  <header class="top"><div class="topin"><a class="brand" href="./"><span class="mark">🎧</span><span>DIGIY AUDIO<span class="sub">LIBERTÉ ∞</span></span></a><nav class="nav"><a class="main" href="https://digiylyfe.com/">↩️ <span class="txt">Site</span></a><a href="https://digiy-hub.digiylyfe.com/">🧭 <span class="txt">HUB</span></a><a href="https://tarifs.digiylyfe.com/">📦 <span class="txt">Tarifs</span></a><a href="https://wa.me/221771342889?text=Bonjour%20DIGIY%2C%20je%20viens%20du%20module%20DIGIY%20AUDIO%20public." target="_blank" rel="noopener">💬 <span class="txt">WhatsApp</span></a></nav></div></header>
+  <header class="top"><div class="topin"><a class="brand" href="./"><span class="mark">🎧</span><span>DIGIY AUDIO<span class="sub">Thomas fr-FR préféré</span></span></a><nav class="nav"><a class="main" href="https://digiylyfe.com/">↩️ <span class="txt">Site</span></a><a href="https://digiy-hub.digiylyfe.com/">🧭 <span class="txt">HUB</span></a><a href="https://tarifs.digiylyfe.com/">📦 <span class="txt">Tarifs</span></a><a href="https://wa.me/221771342889?text=Bonjour%20DIGIY%2C%20je%20viens%20du%20module%20DIGIY%20AUDIO%20public." target="_blank" rel="noopener">💬 <span class="txt">WhatsApp</span></a></nav></div></header>
 
   <main class="wrap">
     <section class="hero">
-      <div class="badge">DIGIY AUDIO V2 · LIBERTÉ ∞</div>
-      <h1>Écouter ici, emporter en MP3.</h1>
-      <p class="lead">Colle ton article, range-le et choisis ta voix. La création du MP3 se fait sur ton appareil. Tu peux ensuite écouter le fichier sans réseau.</p>
-      <div class="actions"><a class="btn soft" href="#lib">Créer ou écouter un MP3</a><button class="btn" id="playWelcome" type="button">▶️ Écouter l’explication</button><button class="btn stop" id="stopAudio" type="button">⏹ Arrêt</button><span class="state" id="audioState">Prêt à écouter.</span></div>
+      <div class="badge">🦅 Public · offert pour commencer</div>
+      <h1>Écouter ses textes simplement.</h1>
+      <p class="lead">Tu colles un texte, un article ou une note. DIGIY le garde dans ton navigateur. La voix préférée est maintenant Thomas fr-FR quand elle est disponible, puis DIGIY garde le choix.</p>
+      <div class="actions"><button class="btn" id="playWelcome" type="button">▶️ Écouter l’explication</button><button class="btn stop" id="stopAudio" type="button">⏹ Arrêt</button><span class="state" id="audioState">Prêt à écouter.</span></div>
       <div class="progress"><span id="audioProgress"></span></div>
       <div class="settings" aria-label="Réglages de voix">
         <div class="field"><label for="voiceSelect">Voix du téléphone</label><select id="voiceSelect"><option value="">Chargement des voix…</option></select></div>
@@ -47,27 +40,10 @@ body.light{--muted:#445a52;--text:#183c33;--line:#ceddd1;background:#f8f3e8;colo
     </section>
 
     <section class="grid">
-      <aside class="card"><h2>📥 Ajouter un texte</h2><p class="help">Colle ton article, ta note, ton message ou ton idée. Historique local. La traduction volontaire envoie le texte à MyMemory. Les voix système peuvent utiliser le réseau.</p><textarea id="textInput" placeholder="Colle ou écris ton texte ici..."></textarea><div class="row"><button class="btn" id="saveText" type="button">Ranger ce texte</button><button class="btn soft" id="clearInput" type="button">Nettoyer</button><a class="btn soft" href="#lib" id="goMP3">Ranger et préparer le MP3 ↓</a></div><p class="tiny" id="countInfo">Chargement des textes…</p><div class="list" id="textList"></div></aside>
-      <section class="card"><div class="readerHead"><div><div class="kicker" id="readerKicker">Première écoute</div><h2 id="readerTitle">Comprendre DIGIY AUDIO</h2></div><button class="btn" id="playCurrent" type="button">🔊 Écouter ce texte</button><a class="btn soft" href="#lib">MP3 ↓</a></div><article class="text" id="readerText"></article><p class="tiny" id="readerStats"></p><div class="row"><button class="btn soft" id="theme">Mode clair</button><button class="btn soft" id="smaller">A−</button><button class="btn soft" id="larger">A+</button><button id="removeText" class="btn soft">Supprimer ce texte</button></div></section>
+      <aside class="card"><h2>📥 Ajouter un texte</h2><p class="help">Colle ton article, ta note, ton message ou ton idée. Le texte reste dans ce navigateur.</p><textarea id="textInput" placeholder="Colle ou écris ton texte ici..."></textarea><div class="row"><button class="btn" id="saveText" type="button">Ranger ce texte</button><button class="btn soft" id="clearInput" type="button">Nettoyer</button></div><p class="tiny" id="countInfo">Chargement des textes…</p><div class="list" id="textList"></div></aside>
+      <section class="card"><div class="readerHead"><div><div class="kicker" id="readerKicker">Première écoute</div><h2 id="readerTitle">Comprendre DIGIY AUDIO</h2></div><button class="btn" id="playCurrent" type="button">🔊 Écouter ce texte</button></div><article class="text" id="readerText"></article><p class="tiny" id="readerStats"></p></section>
     </section>
-    <section class="card" id="lib">
-<div class="kicker">LIBERTÉ ∞ · Pocket TTS en français</div>
-<h2>Emporter cet article</h2>
-<p id="picked" class="help"></p>
-<div id="gen" hidden>
-<label>Voix <select id="speaker"><option value="marius">Marius</option><option value="javert" selected>Javert</option></select></label>
-<p class="tiny">Premier usage · environ 135 Mo à télécharger, de préférence en Wi-Fi. Les fichiers du moteur sont conservés si le navigateur le permet. Ton texte reste sur cet appareil. Les chargements du moteur proviennent de Hugging Face et jsDelivr. Laisse la page ouverte pendant la création.</p>
-<label><input id="consent" type="checkbox"> Charger Pocket TTS et créer la piste sur cet appareil.</label>
-<div class="row"><button class="btn" id="make">Créer le MP3</button><button class="btn stop" hidden id="cancel">Annuler</button></div></div>
-<p role="status" id="msg">Chargement…</p>
-<label>Mes écoutes sur cet appareil <select id="tracks"><option value="">Choisir une piste</option></select></label>
-<audio id="player" controls preload="metadata"></audio>
-<div class="row"><button class="btn soft" id="prev">−15 s</button><button class="btn soft" id="next">+15 s</button><label>Vitesse <select id="speed"><option>0.8</option><option selected>1</option><option>1.25</option><option>1.5</option></select></label><a class="btn" hidden id="dl" download>Télécharger</a><button class="btn soft" id="erase" hidden>Supprimer le MP3</button></div>
-<details><summary>Importer un MP3 ou un WAV</summary><input id="file" type="file" accept="audio/mpeg,audio/wav"></details>
-<p class="tiny" id="offline">Pour écouter hors connexion, télécharge le MP3. La lecture écran verrouillé dépend du système.</p>
-<details><summary>Traduire en anglais</summary><p>MyMemory reçoit le texte français par Internet. Utilise uniquement un article public. La traduction sera ajoutée à ton historique local.</p><button class="btn soft" id="trans">Envoyer et traduire le texte public</button><p id="trmsg" role="status"></p></details>
-<p class="tiny">Voix de synthèse · <a href="https://huggingface.co/kyutai/pocket-tts-without-voice-cloning">Kyutai</a> · <a href="https://huggingface.co/Vincweb/pocket-tts-french-onnx">Conversion ONNX int8 par Vincweb</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · dons vocaux CC0 · ONNX Runtime Web · lamejs</p></section>
-<p><a class="btn soft" href="https://pro-action-digiy.digiylyfe.com/">↩ La Voix du Business</a></p><footer>🦅 DIGIY AUDIO — outil public d’écoute simple · textes, articles, notes ∞</footer>
+    <footer>🦅 DIGIY AUDIO — outil public d’écoute simple · textes, articles, notes ∞</footer>
   </main>
 
   <script>
@@ -82,8 +58,6 @@ body.light{--muted:#445a52;--text:#183c33;--line:#ceddd1;background:#f8f3e8;colo
     var els={playWelcome:$('playWelcome'),playCurrent:$('playCurrent'),stop:$('stopAudio'),state:$('audioState'),bar:$('audioProgress'),voiceSelect:$('voiceSelect'),rate:$('rateInput'),pitch:$('pitchInput'),rateLabel:$('rateLabel'),pitchLabel:$('pitchLabel'),testVoice:$('testVoice'),voiceHint:$('voiceHint'),input:$('textInput'),save:$('saveText'),clear:$('clearInput'),list:$('textList'),count:$('countInfo'),kicker:$('readerKicker'),title:$('readerTitle'),text:$('readerText'),stats:$('readerStats')};
     var synth=window.speechSynthesis||null;
     var speaking=false, runId=0, currentIndex=0, currentParts=[], timer=null, keepAliveTimer=null, articles=loadArticles(), selectedId=articles[0].id;
-    try{for(const a of JSON.parse(localStorage.getItem('digiyAudioArticles')||'[]')){
- if(a&&!a.isWelcome&&typeof a.original==='string'&&!articles.some(x=>x.id==='legacy-'+a.id))articles.push({id:'legacy-'+a.id,title:a.title||titleOf(a.original),text:a.original,timestamp:a.timestamp||''})}}catch{}
     els.rate.value=localStorage.getItem(RATE_KEY)||'0.84';
     els.pitch.value=localStorage.getItem(PITCH_KEY)||'1.02';
 
@@ -104,108 +78,21 @@ body.light{--muted:#445a52;--text:#183c33;--line:#ceddd1;background:#f8f3e8;colo
     function startProgress(total,localRun){clearInterval(timer);var count=Math.max(1,total);setBar(2);timer=setInterval(function(){if(!speaking||localRun!==runId){clearInterval(timer);return}setBar((currentIndex/count)*100)},200)}
     function startKeepAlive(localRun){clearInterval(keepAliveTimer);keepAliveTimer=setInterval(function(){if(localRun!==runId||!speaking){clearInterval(keepAliveTimer);keepAliveTimer=null;return}try{synth&&synth.resume&&synth.resume()}catch(e){}},4000)}
     function finish(localRun){if(localRun!==runId)return;speaking=false;clearInterval(timer);timer=null;clearInterval(keepAliveTimer);keepAliveTimer=null;setBar(100);setState('Lecture terminée.');els.playWelcome.textContent='▶️ Écouter l’explication';els.playCurrent.textContent='🔊 Écouter ce texte';setTimeout(function(){if(localRun===runId){setBar(0);setState('Prêt à écouter.')}},800)}
-    function speakNext(localRun){if(localRun!==runId)return;if(currentIndex>=currentParts.length){finish(localRun);return}var u=new SpeechSynthesisUtterance(currentParts[currentIndex]);currentIndex++;u.lang='fr-FR';u.rate=Number(els.rate.value)||0.84;u.pitch=Number(els.pitch.value)||1.02;u.volume=1;if(speechLanguage==='en')u.lang='en-US';var voice=speechLanguage==='en'?voices().find(v=>/^en/i.test(v.lang)):chosenVoice();if(voice){u.voice=voice;u.lang=voice.lang||'fr-FR'}u.onstart=function(){if(localRun===runId)setState('Lecture en cours…')};u.onend=function(){speakNext(localRun)};u.onerror=function(){if(localRun===runId){speaking=false;clearInterval(timer);timer=null;clearInterval(keepAliveTimer);keepAliveTimer=null;setState('Cette voix a bloqué. Choisis une autre voix, ou ouvre dans Safari.');els.playWelcome.textContent='▶️ Écouter l’explication';els.playCurrent.textContent='🔊 Écouter ce texte'}};try{synth.speak(u);try{synth.resume()}catch(e){}}catch(e){setState('Lecteur vocal indisponible sur ce navigateur.')}}
-    let speechLanguage='fr';function speak(text,lang){speechLanguage=lang||'fr';audio.pause();if(speaking){stop();return}if(!synth||typeof SpeechSynthesisUtterance==='undefined'){setState('Lecteur vocal indisponible sur ce navigateur.');return}populateVoices();currentParts=splitText(text);if(!currentParts.length)return;runId++;var localRun=runId;currentIndex=0;speaking=true;setState('Lecture demandée…');els.playWelcome.textContent='⏹ Arrêter';els.playCurrent.textContent='⏹ Arrêter';startProgress(currentParts.length,localRun);startKeepAlive(localRun);speakNext(localRun)}
+    function speakNext(localRun){if(localRun!==runId)return;if(currentIndex>=currentParts.length){finish(localRun);return}var u=new SpeechSynthesisUtterance(currentParts[currentIndex]);currentIndex++;u.lang='fr-FR';u.rate=Number(els.rate.value)||0.84;u.pitch=Number(els.pitch.value)||1.02;u.volume=1;var voice=chosenVoice();if(voice){u.voice=voice;u.lang=voice.lang||'fr-FR'}u.onstart=function(){if(localRun===runId)setState('Lecture en cours…')};u.onend=function(){speakNext(localRun)};u.onerror=function(){if(localRun===runId){speaking=false;clearInterval(timer);timer=null;clearInterval(keepAliveTimer);keepAliveTimer=null;setState('Cette voix a bloqué. Choisis une autre voix, ou ouvre dans Safari.');els.playWelcome.textContent='▶️ Écouter l’explication';els.playCurrent.textContent='🔊 Écouter ce texte'}};try{synth.speak(u);try{synth.resume()}catch(e){}}catch(e){setState('Lecteur vocal indisponible sur ce navigateur.')}}
+    function speak(text){if(speaking){stop();return}if(!synth||typeof SpeechSynthesisUtterance==='undefined'){setState('Lecteur vocal indisponible sur ce navigateur.');return}populateVoices();currentParts=splitText(text);if(!currentParts.length)return;runId++;var localRun=runId;currentIndex=0;speaking=true;setState('Lecture demandée…');els.playWelcome.textContent='⏹ Arrêter';els.playCurrent.textContent='⏹ Arrêter';startProgress(currentParts.length,localRun);startKeepAlive(localRun);speakNext(localRun)}
     function titleOf(text){var clean=String(text||'').replace(/\s+/g,' ').trim();return clean?clean.length>58?clean.slice(0,58)+'…':clean:'Texte à écouter'}
     function selected(){return articles.find(function(x){return x.id===selectedId})||articles[0]||WELCOME}
-    function render(){var s=selected();$('removeText').hidden=!!s.isWelcome;$('picked').textContent=s.title;$('consent').checked=false;els.kicker.textContent=s.isWelcome?'Première écoute':'Texte rangé';els.title.textContent=s.title;els.text.textContent=s.text;var words=(s.text.match(/\S+/g)||[]).length;els.stats.textContent='📝 '+words+' mots · ⏱️ environ '+Math.max(1,Math.ceil(words/130))+' min d’écoute';els.count.textContent=articles.filter(function(x){return !x.isWelcome}).length+' texte(s) ajouté(s) + la première écoute DIGIY.';els.list.innerHTML='';articles.forEach(function(item){var btn=document.createElement('button');btn.type='button';btn.className='item'+(item.id===s.id?' active':'');btn.innerHTML='<strong>'+(item.isWelcome?'🎧 ':'')+escapeHtml(item.title)+'</strong><small>'+escapeHtml(item.timestamp)+'</small>';btn.onclick=function(){selectedId=item.id;render()};els.list.appendChild(btn)})}
+    function render(){var s=selected();els.kicker.textContent=s.isWelcome?'Première écoute':'Texte rangé';els.title.textContent=s.title;els.text.textContent=s.text;var words=(s.text.match(/\S+/g)||[]).length;els.stats.textContent='📝 '+words+' mots · ⏱️ environ '+Math.max(1,Math.ceil(words/130))+' min d’écoute';els.count.textContent=articles.filter(function(x){return !x.isWelcome}).length+' texte(s) ajouté(s) + la première écoute DIGIY.';els.list.innerHTML='';articles.forEach(function(item){var btn=document.createElement('button');btn.type='button';btn.className='item'+(item.id===s.id?' active':'');btn.innerHTML='<strong>'+(item.isWelcome?'🎧 ':'')+escapeHtml(item.title)+'</strong><small>'+escapeHtml(item.timestamp)+'</small>';btn.onclick=function(){selectedId=item.id;render()};els.list.appendChild(btn)})}
     function escapeHtml(value){return String(value||'').replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-    function add(){var text=els.input.value.trim();if(!text){els.input.focus();return}var item={id:String(Date.now()),title:titleOf(text),timestamp:new Date().toLocaleString('fr-FR'),isWelcome:false,text:text};articles.unshift(item);selectedId=item.id;els.input.value='';saveArticles();render();msg('Article sélectionné. Choisis ta voix pour le MP3.')}
+    function add(){var text=els.input.value.trim();if(!text){els.input.focus();return}var item={id:String(Date.now()),title:titleOf(text),timestamp:new Date().toLocaleString('fr-FR'),isWelcome:false,text:text};articles.unshift(item);selectedId=item.id;els.input.value='';saveArticles();render()}
 
-    els.playWelcome.onclick=function(){speak(WELCOME.text)};els.playCurrent.onclick=function(){speak(selected().text,selected().language)};els.stop.onclick=()=>{audio.pause();stop()};els.save.onclick=add;els.clear.onclick=function(){els.input.value='';els.input.focus()};els.testVoice.onclick=function(){speak('Bonjour frérot. Ceci est Thomas, la voix préférée pour DIGIY AUDIO. Si le rendu est bon, on garde cette voix pour écouter les textes.')};els.voiceSelect.onchange=function(){localStorage.setItem(VOICE_KEY,els.voiceSelect.value);setState('Voix choisie. Clique sur Tester.');};els.rate.oninput=updateLabels;els.pitch.oninput=updateLabels;
+    els.playWelcome.onclick=function(){speak(WELCOME.text)};els.playCurrent.onclick=function(){speak(selected().text)};els.stop.onclick=stop;els.save.onclick=add;els.clear.onclick=function(){els.input.value='';els.input.focus()};els.testVoice.onclick=function(){speak('Bonjour frérot. Ceci est Thomas, la voix préférée pour DIGIY AUDIO. Si le rendu est bon, on garde cette voix pour écouter les textes.')};els.voiceSelect.onchange=function(){localStorage.setItem(VOICE_KEY,els.voiceSelect.value);setState('Voix choisie. Clique sur Tester.');};els.rate.oninput=updateLabels;els.pitch.oninput=updateLabels;
     window.addEventListener('beforeunload',stop);document.addEventListener('visibilitychange',function(){if(!document.hidden&&speaking&&synth){try{synth.resume()}catch(e){}}});
     if(synth&&synth.getVoices){try{synth.getVoices()}catch(e){}try{synth.onvoiceschanged=function(){populateVoices()}}catch(e){}}
-const audio=$('player'), list=$('tracks'), msg=t=>$('msg').textContent=t;
-let url,active='',busy=false;
-let font=Number(localStorage.getItem('lib.font'))||18;
-function sizeBy(n){font=Math.min(38,Math.max(14,font+n));els.text.style.fontSize=font+'px';localStorage.setItem('lib.font',font)}
-function theme(light){document.body.classList.toggle('light',light);$('theme').textContent=light?'Mode sombre':'Mode clair';localStorage.setItem('lib.theme',light?'light':'dark')}
-theme(localStorage.getItem('lib.theme')==='light');$('theme').onclick=()=>theme(!document.body.classList.contains('light'));
-sizeBy(0);$('smaller').onclick=()=>sizeBy(-2);$('larger').onclick=()=>sizeBy(2);
-$('removeText').onclick=()=>{const a=selected();if(a.isWelcome||!confirm('Supprimer cet article de l’historique local ? Ses MP3 restent disponibles.'))return;
- articles=articles.filter(x=>x!==a);
- if(String(a.id).startsWith('legacy-')){const key='digiyAudioArticles';const old=JSON.parse(localStorage.getItem(key)||'[]');localStorage.setItem(key,JSON.stringify(old.filter(x=>'legacy-'+x.id!==a.id)))}
- selectedId=articles[0].id;saveArticles();render()};
-const db=new Promise((ok,no)=>{const q=indexedDB.open('digiy-liberte',1);q.onupgradeneeded=()=>q.result.createObjectStore('tracks');q.onsuccess=()=>ok(q.result);q.onerror=()=>no(q.error)});
-async function store(op,...args){
- const d=await db;
- return new Promise((ok,no)=>{const tx=d.transaction('tracks',op==='get'?'readonly':'readwrite'),q=tx.objectStore('tracks')[op](...args);tx.oncomplete=()=>ok(q.result);tx.onabort=()=>no(tx.error)})
-}
-const catalog=()=>JSON.parse(localStorage.getItem('lib.catalog')||'[]');
-function menu(){list.replaceChildren(new Option('Choisir une piste',''));for(const t of catalog())list.add(new Option(t.name,t.id));list.value=active}
-function remember(){if(active&&Number.isFinite(audio.currentTime)&&audio.readyState)localStorage.setItem('lib.pos.'+active,audio.ended?0:audio.currentTime)}
-function show(blob,id){
- audio.pause();remember();active='';if(url)URL.revokeObjectURL(url);audio.removeAttribute('src');audio.load();
- $('dl').hidden=$('erase').hidden=!blob;
- if(!blob){localStorage.removeItem('lib.last');return}
- active=id;url=URL.createObjectURL(blob);audio.src=url;list.value=id;localStorage.setItem('lib.last',id);
- $('dl').href=url;$('dl').download='DIGIY-'+id+(blob.type.includes('wav')?'.wav':'.mp3');
-}
-async function choose(id){if(!id)return show(null);const blob=await store('get',id);if(blob)show(blob,id);else msg('Piste locale indisponible.')}
-async function keep(blob,name){
- const id=crypto.randomUUID();
- try{await store('put',blob,id);localStorage.setItem('lib.catalog',JSON.stringify([{name,id},...catalog()]));menu();msg('Piste enregistrée sur cet appareil.')}catch{msg('Stockage indisponible. Télécharge la piste maintenant.')}
- show(blob,id)
-}
-audio.onloadedmetadata=()=>{const p=Number(localStorage.getItem('lib.pos.'+active));if(p>0&&p<audio.duration-1)audio.currentTime=p;audio.playbackRate=+$('speed').value};
-audio.onplay=()=>{stop();if('mediaSession' in navigator&&window.MediaMetadata)navigator.mediaSession.metadata=new MediaMetadata({title:'LIBERTÉ',artist:'DIGIY AUDIO'})};
-audio.ontimeupdate=audio.onpause=audio.onended=remember;window.addEventListener('pagehide',remember);
-const seek=n=>{if(isFinite(audio.duration))audio.currentTime=Math.max(0,Math.min(audio.duration,audio.currentTime+n))};
-$('prev').onclick=()=>seek(-15);$('next').onclick=()=>seek(15);$('speed').onchange=()=>audio.playbackRate=+$('speed').value;
-if('mediaSession'in navigator)for(const [k,fn] of Object.entries({play:()=>audio.play(),pause:()=>audio.pause(),seekbackward:e=>seek(-(e.seekOffset||15)),seekforward:e=>seek(e.seekOffset||15),seekto:e=>{if(isFinite(e.seekTime))audio.currentTime=e.seekTime}}))try{navigator.mediaSession.setActionHandler(k,fn)}catch{}
-list.onchange=()=>choose(list.value);
-$('erase').onclick=async()=>{const id=active;if(!id||!confirm('Supprimer cet audio de ce navigateur ?'))return;show(null);await store('delete',id);localStorage.removeItem('lib.pos.'+id);localStorage.setItem('lib.catalog',JSON.stringify(catalog().filter(t=>t.id!==id)));menu();msg('Piste supprimée.')};
-$('file').onchange=async e=>{const f=e.target.files[0];if(f&&/\.(mp3|wav)$/i.test(f.name))await keep(f,f.name);e.target.value=''};
-menu();choose(localStorage.getItem('lib.last')).catch(()=>msg('Stockage local indisponible.'));
-let engine=null;
-const available=window.isSecureContext&&window.WebAssembly&&window.Worker&&crypto.subtle&&window.BigInt64Array&&AbortSignal.timeout;
-$('gen').hidden=!available;
-msg(available?'Choisis Javert ou Marius pour ton texte en français.':'La création MP3 nécessite un navigateur récent et une connexion HTTPS. La lecture reste disponible.');
-function releaseEngine(){
- engine?.terminate();engine=null;busy=false;$('make').disabled=false;$('cancel').hidden=true
-}
-$('cancel').onclick=()=>{releaseEngine();msg('Création annulée. Ton article est conservé.')};
-$('goMP3').onclick=()=>{if(els.input.value.trim())add()};
-$('make').onclick=()=>{
- if(busy)return;
- const item=selected(),voice=$('speaker').value;
- if(els.input.value.trim()){msg('Clique sur « Ranger ce texte » pour enregistrer ton brouillon avant de créer le MP3.');els.input.focus();return}
- if(item.language==='en')return msg('Le modèle MP3 fonctionne en français. Utilise la lecture immédiate pour l’anglais.');
- if(!item.text.trim()||item.text.length>50000)return msg('Choisis un texte de 1 à 50 000 caractères.');
- if(!$('consent').checked)return msg('Coche la case pour autoriser le chargement du moteur local.');
- busy=true;$('make').disabled=true;$('cancel').hidden=false;$('consent').checked=false;
- msg('Ouverture du moteur…');
- const fail=()=>{releaseEngine();msg('Création interrompue. Vérifie la connexion, l’espace libre et la mémoire. Réessaie avec un texte court. La lecture immédiate reste disponible.')};
- try{
-  engine=new Worker('./liberte-tts.js?v=1212a');
-  engine.onerror=fail;
-  engine.onmessage=async({data})=>{
-   if(data.error){fail();return}
-   if(data.message){msg(data.message);return}
-   if(data.blob){releaseEngine();await keep(data.blob,voice+' · '+item.title);$('player').scrollIntoView({block:'center'})}
-  };
-  engine.postMessage({text:item.text,voice})
- }catch{fail()}
-};
-$('trans').onclick=async()=>{
- const item=selected();if(!confirm('Confirmer l’envoi du texte public à MyMemory ?'))return;
- const out=$('trmsg');$('trans').disabled=true;out.textContent='Traduction en cours…';
- try{
- let text='',pending=Array.from(item.text);
- while(pending.length){
- let n=Math.min(120,pending.length);if(n<pending.length){const j=pending.slice(0,n).lastIndexOf(' ');if(j>40)n=j+1}
- const q=pending.splice(0,n).join('');
- const r=await fetch('https://api.mymemory.translated.net/get?langpair=fr%7Cen&q='+encodeURIComponent(q),{credentials:'omit',referrerPolicy:'no-referrer',cache:'no-store',redirect:'error'});
- const a=await r.json();if(!r.ok||Number(a.responseStatus)!==200||!a.responseData?.translatedText)throw Error();
- text+=a.responseData.translatedText+' ';
- }
- const en={language:'en',id:crypto.randomUUID(),title:'EN · '+item.title,text:text.trim(),timestamp:new Date().toLocaleString('fr-FR')};articles.unshift(en);selectedId=en.id;saveArticles();render();out.textContent='Traduction rangée.'
- }catch{out.textContent='Traduction indisponible. Original conservé.'}finally{$('trans').disabled=false}
-};
-if('serviceWorker'in navigator)navigator.serviceWorker.register('./liberte-sw.js').then(()=>navigator.serviceWorker.ready).then(()=>$('offline').textContent='Lecteur disponible hors connexion sur cet appareil. Télécharge les pistes importantes avant d’effacer les données du navigateur.').catch(()=>{});
-
     updateLabels();populateVoices();render();
   })();
   </script>
+ <script src="https://pro-action-digiy.digiylyfe.com/assets/js/digiy-retour-voix.js?v=retour-voix-20260606" defer></script>
 </body>
 </html>
+
